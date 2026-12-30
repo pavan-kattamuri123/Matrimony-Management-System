@@ -1,0 +1,1 @@
+A console-based Matrimony Management System developed using Core Java and nested if-else statements. The application collects user details and evaluates profile compatibility based on predefined criteria, demonstrating conditional decision-making, user input handling, and logical programming.
