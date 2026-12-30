@@ -1,0 +1,67 @@
+// CONSOLE-BASED-APPLICATION
+// Matrimony management system
+
+package corejava.logicalstatements;
+
+import java.util.Scanner;
+//matrimonial management
+public class TestDemo3 {
+
+	public static void main(String[] args) {
+		System.out.println("main method started");
+		System.out.println("welcome");
+		Scanner Sc = new Scanner(System.in);
+		System.out.println("enter a name");
+		String name = Sc.nextLine();
+		
+		System.out.println("nice meeting you! mr."+name);
+		
+		System.out.println("enter your assets info");
+		double assets = Sc.nextDouble();
+		
+		if(assets>=500000)
+		{	
+			System.out.println("!oh okay");
+			System.out.println("nice continue discussion!");
+			
+			System.out.println("enter your salary:");
+			double sal = Sc.nextDouble();
+			if(sal>=50000)
+			{
+				System.out.println("nice good salary");
+				System.out.println("what is your height? in feet?");
+				double height = Sc.nextDouble();
+				if(height>=5.5)
+				{
+					System.out.println("nice height!");
+					System.out.println("enter your weight?");
+					double weight = Sc.nextDouble();
+					if(weight<90)
+					{
+						System.out.println("nice");
+						System.out.println("happy to hear!");
+						System.out.println("your profile is matched!");
+					}
+					else
+					{
+						System.out.println("you must go to the gym!");
+					}
+				}
+				else
+				{
+					System.out.println("your are to be grown!");
+				}
+			}
+			else 
+			{
+				System.out.println("you can leave for the day");
+			}
+				
+		}
+		else {
+			System.out.println("you can leave for the day!");
+		}
+
+	}
+
+}
